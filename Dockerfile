@@ -1,4 +1,4 @@
-FROM opensearchproject/opensearch:3.9.0
+FROM opensearchproject/opensearch:3.10.1
 MAINTAINER Justin Henderson jhenderson@hasecuritysolutions.com
 
 USER root
